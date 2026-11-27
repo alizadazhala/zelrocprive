@@ -2890,3 +2890,6 @@ body:has(.mobile-panel.is-open) .concierge-invitation { visibility:hidden; }
 
 /* Dining refinements: the same card is filtered by several occasions. */
 .dining-detail-label{font-size:.875rem;font-weight:600;margin-bottom:.5rem}.dining-search{max-width:38rem;margin:1.5rem 0}.destination-dining-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.dining-discuss{display:inline-flex;align-items:center;min-height:44px;margin-top:.75rem}.dining-story{margin-top:3rem;max-width:52rem}.dining-search input,.destination-dining-filters input{min-height:48px;width:100%;font-size:16px;box-sizing:border-box}.destination-dining-filters+ [data-dining-status]{margin-top:1rem}@media(max-width:600px){.destination-dining-filters{grid-template-columns:1fr}.dining-option .dining-practical summary{min-height:44px;font-size:16px}.dining-discuss{font-size:16px}}
+
+/* Legal identity remains readable without competing with the contact actions. */
+.footer-legal{font-size:14px;line-height:1.7;color:inherit;max-width:70rem;margin:2rem auto;padding:0 1.5rem;overflow-wrap:anywhere;opacity:.9}

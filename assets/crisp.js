@@ -31,10 +31,21 @@
     const focusTarget = returnFocus?.checkVisibility?.() === false ? document.querySelector('[data-concierge-open]') : returnFocus;
     focusTarget?.focus();
   }]);
+  function loadChat() {
+   if (!document.querySelector('script[src="https://client.crisp.chat/l.js"]')) {
+    const script = document.createElement('script');
+    script.src = 'https://client.crisp.chat/l.js';
+    script.async = true;
+    script.id = 'zelroc-crisp-client';
+    script.onerror = () => { failed = true; };
+    document.head.appendChild(script);
+  }
+  }
   // Delegation also covers dynamically inserted controls, without duplicate handlers.
   document.addEventListener('click', event => {
     const control = event.target.closest?.('[data-crisp-open]');
     if (!control || event.defaultPrevented || event.button > 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    loadChat(); // Do not contact Crisp or set its browser storage before a chat request.
     document.dispatchEvent(new Event('zelroc:close-menu'));
     // Preserve the ordinary link when blocked, still loading, or JavaScript is unavailable.
     if (failed || typeof window.$crisp.is !== 'function') return;
@@ -69,12 +80,5 @@
       failed = true; // Let this same click follow its working href.
     }
   });
-  if (!document.querySelector('script[src="https://client.crisp.chat/l.js"]')) {
-    const script = document.createElement('script');
-    script.src = 'https://client.crisp.chat/l.js';
-    script.async = true;
-    script.id = 'zelroc-crisp-client';
-    script.onerror = () => { failed = true; };
-    document.head.appendChild(script);
-  }
+
 })();

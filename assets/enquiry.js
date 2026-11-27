@@ -29,7 +29,7 @@
       `Occupation: ${value('occupation') || 'Not provided'}`,
       `Company: ${value('company') || 'Not applicable / not specified'}`, '',
       'Please share suitable options and the arrangements you can coordinate.', '',
-      'Kind regards,', value('name'), `Reply email: ${value('email')}`,
+      'Kind regards,', value('name'), `Reply email: ${value('email')}`, `Mobile number: ${value('phone')}`,
     ].join('\n');
     return {subject, body, href: `mailto:info@zelrocprive.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`};
   }
@@ -43,7 +43,7 @@
     const response = await fetcher('https://formsubmit.co/ajax/info@zelrocprive.com', {
       method: 'POST', headers: {'Content-Type':'application/json', 'Accept':'application/json'},
       credentials: 'omit', cache: 'no-store', referrerPolicy: 'strict-origin-when-cross-origin',
-      body: JSON.stringify({name:guest.name, email:guest.email, _replyto:guest.email,
+      body: JSON.stringify({name:guest.name, email:guest.email, phone:guest.phone, _replyto:guest.email,
         _url:'https://zelrocprive.com/contact.html',
         _subject:'ZELRÔC PRIVÉ — '+email.subject.replace(/[\r\n]+/g, ' '), message:email.body, _template:'table'}), signal
     });
@@ -121,6 +121,8 @@
     event.preventDefault();
     if (sending || button.disabled) return;
     for (const field of form.querySelectorAll('[required]')) field.setCustomValidity(field.value.trim() ? '' : 'Please complete this field.');
+    const phone=form.elements.phone, digits=phone.value.replace(/\D/g,'');
+    if(digits.length<7||digits.length>15||!/^[+0-9 ()\-./]+$/.test(phone.value)) phone.setCustomValidity('Please enter a mobile number with country code, using 7–15 digits.');
     if (!form.reportValidity()) return;
     const data = new FormData(form);
     // Honeypot is deliberately excluded from the message and service payload.
@@ -135,7 +137,7 @@
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 30000);
     try {
-      await sendEnquiry(email, {name:String(data.get('name')).trim(),email:String(data.get('email')).trim()}, root.fetch.bind(root), controller.signal);
+      await sendEnquiry(email, {name:String(data.get('name')).trim(),email:String(data.get('email')).trim(),phone:String(data.get('phone')).trim()}, root.fetch.bind(root), controller.signal);
       status.textContent = 'Thank you. Your enquiry has been submitted to our delivery service. We will reply personally to your email address.';
       button.textContent = 'Enquiry Submitted';
     } catch (error) {
