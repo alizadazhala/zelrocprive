@@ -1,0 +1,176 @@
+{
+  "version": "2026-12-09",
+  "currency": "GBP",
+  "companyNumber": "17194782",
+  "vatStatus": "registered",
+  "vatNumber": null,
+  "retentionEnquiriesMonths": 6,
+  "retentionClientRecordsYears": 6,
+  "legalApproved": false,
+  "fulfilmentReady": false,
+  "apiBase": null,
+  "feePolicy": "Planning and concierge fees and digital itineraries are non-refundable once paid, because work begins immediately and digital products are delivered instantly. This does not affect your statutory rights. If we cannot deliver what you paid for, tell us in writing and we will review it.",
+  "tripTypes": [
+    "Luxury travel",
+    "Corporate travel",
+    "Girls trip",
+    "Couple trip",
+    "Family trip",
+    "Celebration trip"
+  ],
+  "products": [
+    {
+      "id": "ready-made",
+      "title": "Ready-Made Itinerary",
+      "priceLabel": "£250",
+      "preview": "A fixed-destination PDF, for its stated dates. Instant download and email after verified payment.",
+      "delivery": "Instant PDF download and email after verified payment, with Terms & Conditions, booking checklist and supplier payment guidance.",
+      "mode": "digital",
+      "variants": [
+        {
+          "id": "ready-maldives",
+          "label": "Maldives",
+          "amountGBP": 250,
+          "revolutPaymentLink": null,
+          "dates": null,
+          "pdfReady": false
+        },
+        {
+          "id": "ready-grindelwald",
+          "label": "Grindelwald",
+          "amountGBP": 250,
+          "revolutPaymentLink": null,
+          "dates": null,
+          "pdfReady": false
+        }
+      ],
+      "cardPreview": "A destination, a date, a PDF. Instant after verified payment."
+    },
+    {
+      "id": "bespoke",
+      "title": "Bespoke Itinerary",
+      "priceLabel": "£595",
+      "preview": "Up to 10 days, 2 destinations and 4 travellers. Delivered in 7 working days after your questionnaire; 1 revision.",
+      "delivery": "Confirmation pack immediately after verified payment. Finished itinerary within 7 working days of a complete questionnaire; the delivery date is confirmed in writing. One revision round.",
+      "mode": "bespoke",
+      "variants": [
+        {
+          "id": "bespoke-595",
+          "label": "Bespoke planning",
+          "amountGBP": 595,
+          "revolutPaymentLink": null
+        }
+      ],
+      "cardPreview": "A personal plan for up to 10 days. Seven working days; one revision."
+    },
+    {
+      "id": "dining-events",
+      "title": "Dining & Events",
+      "priceLabel": "£200 single fix / £350 full planning",
+      "preview": "One table or tasting, or a considered dining and events plan. Shaped around your trip or occasion.",
+      "delivery": "Confirmation pack immediately after verified payment. The agreed planning scope and delivery date are confirmed in writing before payment.",
+      "mode": "bespoke",
+      "variants": [
+        {
+          "id": "dining-single",
+          "label": "Single fix",
+          "amountGBP": 200,
+          "revolutPaymentLink": null
+        },
+        {
+          "id": "dining-full",
+          "label": "Full planning",
+          "amountGBP": 350,
+          "revolutPaymentLink": null
+        }
+      ],
+      "cardPreview": "One considered reservation, or your whole occasion planned."
+    },
+    {
+      "id": "corporate",
+      "title": "Corporate Travel",
+      "priceLabel": "Price on request",
+      "preview": "Planning for a 3–4 day business trip. Four-star and luxury options; your fee is confirmed in writing before payment.",
+      "delivery": "Confirmation pack immediately after verified payment. The scope, final fee and delivery date are agreed in writing before payment.",
+      "mode": "quote",
+      "variants": [
+        {
+          "id": "corporate-quote",
+          "label": "Written corporate proposal",
+          "amountGBP": null,
+          "revolutPaymentLink": null
+        }
+      ],
+      "cardPreview": "A business trip, thoughtfully planned. Your fee agreed in writing."
+    },
+    {
+      "id": "concierge",
+      "title": "On-Trip Concierge",
+      "priceLabel": "Add-on only",
+      "preview": "Personal help by message throughout your chosen days. Available alongside an agreed planning service.",
+      "delivery": "Confirmation pack immediately after verified payment, confirming your start/end dates, contact instructions, agreed coverage and service hours.",
+      "mode": "addon",
+      "variants": [
+        {
+          "id": "concierge-1",
+          "label": "1 day",
+          "amountGBP": 95,
+          "revolutPaymentLink": null
+        },
+        {
+          "id": "concierge-3",
+          "label": "3 days",
+          "amountGBP": 255,
+          "wasGBP": 285,
+          "revolutPaymentLink": null
+        },
+        {
+          "id": "concierge-5",
+          "label": "5 days",
+          "amountGBP": 425,
+          "wasGBP": 475,
+          "revolutPaymentLink": null
+        },
+        {
+          "id": "concierge-7",
+          "label": "7 days",
+          "amountGBP": 595,
+          "wasGBP": 665,
+          "revolutPaymentLink": null
+        }
+      ],
+      "extraDayGBP": 85,
+      "cardPreview": "Personal support while you travel. An add-on to your planning."
+    },
+    {
+      "id": "bundle",
+      "title": "Itinerary + Concierge Bundle",
+      "priceLabel": "£850 / £1,020 / £1,190",
+      "preview": "Bespoke planning and concierge for your whole 3, 5 or 7-day trip. One total, with one personal point of contact.",
+      "delivery": "Confirmation pack immediately after verified payment. Bespoke itinerary delivered within 7 working days of your complete questionnaire, with one revision round. Concierge throughout the agreed trip dates.",
+      "mode": "bundle",
+      "variants": [
+        {
+          "id": "bundle-3",
+          "label": "3 days — total",
+          "amountGBP": 850,
+          "revolutPaymentLink": null
+        },
+        {
+          "id": "bundle-5",
+          "label": "5 days — total",
+          "amountGBP": 1020,
+          "revolutPaymentLink": null
+        },
+        {
+          "id": "bundle-7",
+          "label": "7 days — total",
+          "amountGBP": 1190,
+          "revolutPaymentLink": null
+        }
+      ],
+      "cardPreview": "Your itinerary and on-trip support. One total for 3, 5 or 7 days."
+    }
+  ],
+  "pricesIncludeVAT": true
+}

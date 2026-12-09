@@ -32,6 +32,7 @@
     focusTarget?.focus();
   }]);
   function loadChat() {
+   if(window.ZelrocPrivacy?.chatAllowed()!==true)return;
    if (!document.querySelector('script[src="https://client.crisp.chat/l.js"]')) {
     const script = document.createElement('script');
     script.src = 'https://client.crisp.chat/l.js';
