@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09",
+  "version": "2026-12-10",
   "currency": "GBP",
   "companyNumber": "17194782",
   "vatStatus": "registered",
@@ -44,7 +44,15 @@
           "pdfReady": false
         }
       ],
-      "cardPreview": "A destination, a date, a PDF. Instant after verified payment."
+      "cardPreview": "A destination, a date, a PDF. Instant after verified payment.",
+      "inclusions": [
+        "A fixed-destination PDF for its stated dates",
+        "A day-by-day plan and researched recommendations",
+        "Supplier booking links and practical logistics",
+        "Packing and booking checklists",
+        "Instant download and email after verified payment"
+      ],
+      "personalNote": "Another destination or different dates in mind? Ask us about a personal plan."
     },
     {
       "id": "bespoke",
@@ -61,7 +69,15 @@
           "revolutPaymentLink": null
         }
       ],
-      "cardPreview": "A personal plan for up to 10 days. Seven working days; one revision."
+      "cardPreview": "A personal plan for up to 10 days. Seven working days; one revision.",
+      "inclusions": [
+        "Up to 10 days, 2 destinations and 4 travellers",
+        "A plan shaped around your preferences and budget",
+        "Hotel, dining and activity suggestions with supplier links",
+        "Day-by-day logistics and practical checklists",
+        "Seven working days after your questionnaire; one revision"
+      ],
+      "personalNote": "A particular place, pace or experience? Tell us what you would like us to explore."
     },
     {
       "id": "dining-events",
@@ -84,7 +100,14 @@
           "revolutPaymentLink": null
         }
       ],
-      "cardPreview": "One considered reservation, or your whole occasion planned."
+      "cardPreview": "One considered reservation, or your whole occasion planned.",
+      "inclusions": [
+        "One table or tasting, or a full dining and events plan",
+        "Options shaped around your taste, budget and occasion",
+        "Supplier reservation links and practical timing",
+        "Your agreed scope and delivery date confirmed in writing"
+      ],
+      "personalNote": "A favourite cuisine, a surprise evening or a celebration—tell us what you have in mind."
     },
     {
       "id": "corporate",
@@ -101,7 +124,15 @@
           "revolutPaymentLink": null
         }
       ],
-      "cardPreview": "A business trip, thoughtfully planned. Your fee agreed in writing."
+      "cardPreview": "A business trip, thoughtfully planned. Your fee agreed in writing.",
+      "inclusions": [
+        "Planning for a 3–4 day business trip",
+        "Four-star and luxury options suited to your schedule",
+        "Accommodation, transfers and meeting logistics guidance",
+        "Dining and practical arrangements around your working day",
+        "Your scope, fee and delivery date agreed in writing"
+      ],
+      "personalNote": "Share your schedule and priorities; we will explore suitable options around them."
     },
     {
       "id": "concierge",
@@ -140,7 +171,14 @@
         }
       ],
       "extraDayGBP": 85,
-      "cardPreview": "Personal support while you travel. An add-on to your planning."
+      "cardPreview": "Personal support while you travel. An add-on to your planning.",
+      "inclusions": [
+        "Support by message during your agreed trip dates",
+        "Help exploring reservations, celebrations and thoughtful gifts",
+        "Practical support when plans change",
+        "Dates, coverage and your add-on total agreed personally"
+      ],
+      "personalNote": "A spontaneous table, a thoughtful gift or a change of plan—share what you need."
     },
     {
       "id": "bundle",
@@ -169,7 +207,15 @@
           "revolutPaymentLink": null
         }
       ],
-      "cardPreview": "Your itinerary and on-trip support. One total for 3, 5 or 7 days."
+      "cardPreview": "Your itinerary and on-trip support. One total for 3, 5 or 7 days.",
+      "inclusions": [
+        "Bespoke planning for your 3, 5 or 7-day trip",
+        "Recommendations matched to your preferences and budget",
+        "A day-by-day itinerary and practical guidance",
+        "One revision to your bespoke plan",
+        "Concierge support throughout the agreed trip dates"
+      ],
+      "personalNote": "From your first idea to requests while you are away, tell us what matters to you."
     }
   ],
   "pricesIncludeVAT": true
