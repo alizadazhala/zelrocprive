@@ -1,0 +1,588 @@
+{
+  "date": "2026-12-10",
+  "repository": "alizadazhala/zelrocprive",
+  "compared_commit": "7a3bd3e03082ea9f83dfe38dfd5e0ec662190b09",
+  "comparison": "SHA-256 file contents, not modification dates",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "status": "new",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "assets/planning-config.json",
+      "status": "changed",
+      "sha256": "4778e32337641a583aff553ff862e2f77dec2f04bbaac1fd0f1ca56bbb67f0b5"
+    },
+    {
+      "path": "assets/site.css",
+      "status": "changed",
+      "sha256": "79d51ad4816926477fd9c9717cf4f946841bd35b1523c77f0aad8785d101abe8"
+    },
+    {
+      "path": "atlas-abu-dhabi.html",
+      "status": "changed",
+      "sha256": "29fcd5451b7b58794905b6e660ea28cf8bfb010f57fe35ffc466398c0e5b03b0"
+    },
+    {
+      "path": "atlas-ahuriri-valley.html",
+      "status": "changed",
+      "sha256": "c5d3daf5a2f1c476ab2178c59f23532e01c6df83570787e6ce1cad70c7f5e3e2"
+    },
+    {
+      "path": "atlas-amalfi-capri.html",
+      "status": "changed",
+      "sha256": "02f2e1c713b502d94dd377dc38579e4095cbcdd460caaff0699a29c3c5aa4af0"
+    },
+    {
+      "path": "atlas-antibes.html",
+      "status": "changed",
+      "sha256": "cf6690e6c40286a81f76440d086d24859ce1636d1a177ebbe2ac127cbdb47419"
+    },
+    {
+      "path": "atlas-bali.html",
+      "status": "changed",
+      "sha256": "a1047f8b39a5dbbcd5d01eb47b25a5cf89d0d798c42c34ce97fd2196546ec553"
+    },
+    {
+      "path": "atlas-basel.html",
+      "status": "changed",
+      "sha256": "82a19f1a9dd3d7a3905f1d95872c53bb359d810ddeb6b2e581847f340986a0fe"
+    },
+    {
+      "path": "atlas-bhutan.html",
+      "status": "changed",
+      "sha256": "ab832c1d5014c702991d1e75c8d070bc6d2e1bdf3b4150fc6dafc9ff4e78367a"
+    },
+    {
+      "path": "atlas-budapest.html",
+      "status": "changed",
+      "sha256": "20860959d968027053698d3e6cd2920d3c26f3400da474791e5f8312a800db8b"
+    },
+    {
+      "path": "atlas-camboriu.html",
+      "status": "changed",
+      "sha256": "c5c193bee77ff39a13a2233fb3a3cc688f588b36acab074a25b077aa85ea4c27"
+    },
+    {
+      "path": "atlas-cannes.html",
+      "status": "changed",
+      "sha256": "2358483c4ad3952c9b1248c5d734bff6ad85f2d900f8ecc164d69060ead40d0f"
+    },
+    {
+      "path": "atlas-cap-ferrat.html",
+      "status": "changed",
+      "sha256": "557fa58dc21acb1c55b6ec49068efe6874f9d240b92a0a9e5770878006de365b"
+    },
+    {
+      "path": "atlas-cape-town.html",
+      "status": "changed",
+      "sha256": "1ef60d473151ca1e54142687a330345dc40498daed07a061ea9dd3574833b40a"
+    },
+    {
+      "path": "atlas-capri.html",
+      "status": "changed",
+      "sha256": "5be24de2490498a4627867f54399a154ceb615301d1dc0eb910796a3acbc272b"
+    },
+    {
+      "path": "atlas-courchevel.html",
+      "status": "changed",
+      "sha256": "95ba4967852d9b28248c505588bea88d94976e29b44245e6c9a73135d53705a9"
+    },
+    {
+      "path": "atlas-dubai.html",
+      "status": "changed",
+      "sha256": "d5cbf3a7770747dad5035ad3bc250cc6699aa0278e33c0ebd6f13ce6da077253"
+    },
+    {
+      "path": "atlas-edinburgh.html",
+      "status": "changed",
+      "sha256": "249353012673ad806b41312c127d6deaf6a077181a8589c1e07dbe7e9ca0a96c"
+    },
+    {
+      "path": "atlas-egypt.html",
+      "status": "changed",
+      "sha256": "e697417912038aedfefcde7433435c39817faa0d3f03aa3cd9f119af0b0d0eaf"
+    },
+    {
+      "path": "atlas-fogo-island.html",
+      "status": "changed",
+      "sha256": "41d6672cab4905872d7102c590994ff14f2b8860b88e191d775405e3e53a6e33"
+    },
+    {
+      "path": "atlas-french-riviera.html",
+      "status": "changed",
+      "sha256": "66cc0ffba2ef60d9eaaf984745f27dbf38387d9127b5956cdd47c757efc91b17"
+    },
+    {
+      "path": "atlas-gironde.html",
+      "status": "changed",
+      "sha256": "12ceafab46273c4a103e6d5e46025d445f106e5a15d5f6bfca1877615c254d50"
+    },
+    {
+      "path": "atlas-gstaad.html",
+      "status": "changed",
+      "sha256": "1347b00a39e03cd4d54236978959c9979a2d0e720ac55ba70f4606d96e19f849"
+    },
+    {
+      "path": "atlas-ho-chi-minh-city.html",
+      "status": "changed",
+      "sha256": "65dfadd35d8b974bfeb3c768247dbb489e1bee1a248778213ca3a63885024e06"
+    },
+    {
+      "path": "atlas-hong-kong.html",
+      "status": "changed",
+      "sha256": "40ca6346f5fa4a9074b6c186164d09320efb0c4e8030a97930b489d4378a015c"
+    },
+    {
+      "path": "atlas-ibiza.html",
+      "status": "changed",
+      "sha256": "0f717ca6721545be5bbb8fefbe3f5ffee9aa22fd894bd35597632b1b68861d88"
+    },
+    {
+      "path": "atlas-iceland.html",
+      "status": "changed",
+      "sha256": "5a3b16bcc2343331338b5fba9ea04bd57101e03db192b6099f72803c669075fe"
+    },
+    {
+      "path": "atlas-istanbul.html",
+      "status": "changed",
+      "sha256": "5b1c9efb920f2d7e5b961f52607bc467d20e97ed8ac69fff22bcc9e1b5395459"
+    },
+    {
+      "path": "atlas-lake-como.html",
+      "status": "changed",
+      "sha256": "671361438d3db3453b298f29e3c2bbc9352609d986814c8bd37a1d2d840f8019"
+    },
+    {
+      "path": "atlas-lapland.html",
+      "status": "changed",
+      "sha256": "9177d37b07e747fa4b9e54d3b4745de4b5233592af16c54521fe8408bdd57141"
+    },
+    {
+      "path": "atlas-las-vegas.html",
+      "status": "changed",
+      "sha256": "d7488cbc0742ef2dddfba0e68d7d39a6bd6a85e0d52a95261277e627ae65f458"
+    },
+    {
+      "path": "atlas-london.html",
+      "status": "changed",
+      "sha256": "7acb516da54818a74651fa8eef4b8de081b404f4155903c948a2992e7bfdaea3"
+    },
+    {
+      "path": "atlas-lord-howe-island.html",
+      "status": "changed",
+      "sha256": "2aa81abdb5db8e7f71895b303ce129bf023bab2f0509f6b00d8835aef1520e55"
+    },
+    {
+      "path": "atlas-madrid.html",
+      "status": "changed",
+      "sha256": "604f5d6492bb5774ed8692ec3c9d00dcb6152c204378f9ecc4834361fe97450e"
+    },
+    {
+      "path": "atlas-maldives.html",
+      "status": "changed",
+      "sha256": "deba3396334b140f5a453eef707f8b9ef8420e6be03bae81eced157b347c2e15"
+    },
+    {
+      "path": "atlas-mallorca.html",
+      "status": "changed",
+      "sha256": "a32d4e20d5cb5273fe11e5247e607125df0bb157c36554d04ba6ec48a85b3e8d"
+    },
+    {
+      "path": "atlas-miami.html",
+      "status": "changed",
+      "sha256": "8ccecd190eb306bdd222298e15ced3b0719cd4d4f3ec6d7f6907498b6ae883af"
+    },
+    {
+      "path": "atlas-milan.html",
+      "status": "changed",
+      "sha256": "c5116dc28f89f01fe7dfb6a2c2d579b3e79263fedb6941a6edd6318d247517fb"
+    },
+    {
+      "path": "atlas-monte-carlo.html",
+      "status": "changed",
+      "sha256": "a66e9b7b40863eac4249e0be44cac1cbf0ed740feb3b5e3761893e3b33113389"
+    },
+    {
+      "path": "atlas-montenegro.html",
+      "status": "changed",
+      "sha256": "c8d8daec65aca154080f755921050700720016caded67a471efc031e22e72996"
+    },
+    {
+      "path": "atlas-montreux.html",
+      "status": "changed",
+      "sha256": "096e16a244cb6f982fd900678a2bc78cb4ad62e281fc7da5ddc55cddb8cb4c4b"
+    },
+    {
+      "path": "atlas-morocco.html",
+      "status": "changed",
+      "sha256": "9f04290fa84f0362ad78b02449d10d2a0a19fb3e425dc5fa7e29fe7f2a03cd24"
+    },
+    {
+      "path": "atlas-mykonos.html",
+      "status": "changed",
+      "sha256": "3e76a14f455bb7af05693de71ec9474631fc89e45a2e7d0893f477a1631fbf0d"
+    },
+    {
+      "path": "atlas-nairobi.html",
+      "status": "changed",
+      "sha256": "84d999f330a516e2b86bbf797622a6fe6e2c4ef9f0bf2ced3c027006a21d20aa"
+    },
+    {
+      "path": "atlas-namibia.html",
+      "status": "changed",
+      "sha256": "aeece90eb7517e8cc0d18d6577eeb3ee244bf94c7c265be0362cabc71adfb28c"
+    },
+    {
+      "path": "atlas-new-york.html",
+      "status": "changed",
+      "sha256": "92d134a5d3d3d2acd6c76bed9fb184e7444315f072834574057d8ea037c23c37"
+    },
+    {
+      "path": "atlas-nice.html",
+      "status": "changed",
+      "sha256": "44c23b4e23cf16a1b2a35020650770e985f56d91d62a6ce80415a4cc36c9ab96"
+    },
+    {
+      "path": "atlas-oaxaca-coast.html",
+      "status": "changed",
+      "sha256": "71f02e534efe4e837ccae884a398f03e6e0c09f0de96f5a4c91c1225e4936860"
+    },
+    {
+      "path": "atlas-oxfordshire.html",
+      "status": "changed",
+      "sha256": "130464c71d11a6b178e5d05b85ddef94d3e33340b86626ce9fb863660bb040cf"
+    },
+    {
+      "path": "atlas-paris.html",
+      "status": "changed",
+      "sha256": "498c5c4260da3aaa73b2cbd34279365c7a5d73b99666314bbeb196d1cd976104"
+    },
+    {
+      "path": "atlas-peloponnese.html",
+      "status": "changed",
+      "sha256": "bdfa32d0e9fceed7c7814dfaf550d62169ce84cc48eb27233d3f2229ea646e4d"
+    },
+    {
+      "path": "atlas-provence.html",
+      "status": "changed",
+      "sha256": "debea69ad8c45260260c0333c7fe818c2ac4bd994be3c7a327779103e0015bcb"
+    },
+    {
+      "path": "atlas-saint-tropez.html",
+      "status": "changed",
+      "sha256": "7a5958eff93b7571a1248a7f041e9aa35e85a81f27f4751f597a03ea8b228f75"
+    },
+    {
+      "path": "atlas-saudi-red-sea.html",
+      "status": "changed",
+      "sha256": "c8e50f51a3e36ea475e57afa1eb464086f9218f0408331f9b37304ad84ed6b28"
+    },
+    {
+      "path": "atlas-singapore.html",
+      "status": "changed",
+      "sha256": "802800f999dcad1d1b745ca8fbb82234ed629f8f7d96e4a9a4463ca95d5f233f"
+    },
+    {
+      "path": "atlas-st-barth.html",
+      "status": "changed",
+      "sha256": "5388f4bfdb0a5fae721fe56f363d863767691b9fc019b508fda791ee7057c112"
+    },
+    {
+      "path": "atlas-st-moritz.html",
+      "status": "changed",
+      "sha256": "ab1f0d084966e6f6ee1af421e449230ff5a9181c061d22ab38ef2ead5f954ace"
+    },
+    {
+      "path": "atlas-tokyo.html",
+      "status": "changed",
+      "sha256": "940167eb37f4a0a3774fd7ebd22b9e88f9f67c84c7052ec2ea7565dbbdb01afa"
+    },
+    {
+      "path": "atlas-turkiye.html",
+      "status": "changed",
+      "sha256": "d42da6d5c31d256e00a55b8d731b45d87d0a840e8bc5674ae30d5d940e6179fe"
+    },
+    {
+      "path": "atlas-umbria.html",
+      "status": "changed",
+      "sha256": "4ad60911bcab14d9a1a16a8f2c01f11c55a898722dc7a8a01f96d7473da5ec67"
+    },
+    {
+      "path": "atlas-utah.html",
+      "status": "changed",
+      "sha256": "a3c614c355897fa2ebf06262b1749d521bf00635cd09dbae0ba9fd2d6279fde6"
+    },
+    {
+      "path": "atlas-val-disere.html",
+      "status": "changed",
+      "sha256": "1be254437a889f84d06c6cf830955c757f571f826885ffd0812d3831ea037e37"
+    },
+    {
+      "path": "atlas-venice.html",
+      "status": "changed",
+      "sha256": "582fb91fc160751ca7a0b2046bb7e9695f078369778002abf65614fdf7255734"
+    },
+    {
+      "path": "atlas-verbier.html",
+      "status": "changed",
+      "sha256": "148d1e870ad4b2062b3396a9c8744130d469ec6386cc32607ffd5f0ba77ade09"
+    },
+    {
+      "path": "atlas-versailles.html",
+      "status": "changed",
+      "sha256": "c81b0bc35a79eb7972ae9a4553714527542444b259017dc7fc2f19e23a6e6583"
+    },
+    {
+      "path": "atlas-yangshuo.html",
+      "status": "changed",
+      "sha256": "3b06e1cf612c19b6c46c5132ae214339f87dbfd3e27b7e8913b7a73d7c22cf1c"
+    },
+    {
+      "path": "atlas-zermatt.html",
+      "status": "changed",
+      "sha256": "b5ae75f08d81b905fe81e1bef60b10eec072636248c461c627de19dcd6eb0878"
+    },
+    {
+      "path": "business-travel.html",
+      "status": "changed",
+      "sha256": "efd468d554062de7e3f1260f51635b355ecdf39622593c9cff9ec06959cb5825"
+    },
+    {
+      "path": "collection-after-hours.html",
+      "status": "changed",
+      "sha256": "d13861cb88c108df49e22bfdf9d58ed51ebde76f40c0bc849835e02c97f16b21"
+    },
+    {
+      "path": "collection-art-of-leisure.html",
+      "status": "changed",
+      "sha256": "a0a9e428d4e900e31828837203a2f449d64ff5cb0977d601f92336a4590b6ef6"
+    },
+    {
+      "path": "collection-essentials.html",
+      "status": "changed",
+      "sha256": "70d4e8d89e51859957b4b4c8d9921fcd19885637a60b93ba42691d20a31fb39a"
+    },
+    {
+      "path": "collection-gift-of-privilege.html",
+      "status": "changed",
+      "sha256": "f113644cd282324d9c51963ab4274ba27f43c5c89af2b701c0b03d999708baf1"
+    },
+    {
+      "path": "collection-grand-maison-set.html",
+      "status": "changed",
+      "sha256": "b96e416177c6d3e8d4f36e6480e8ba89c4fc6d9a4e22f86d6fb33d8abdea5780"
+    },
+    {
+      "path": "collection-grand-tour.html",
+      "status": "changed",
+      "sha256": "a8196095abb63de158915a3fe3e88feb80fff583f2e4ae6cb2fc4f6873cc6a17"
+    },
+    {
+      "path": "collection-heritage-crest.html",
+      "status": "changed",
+      "sha256": "f1fbcb1d3f71ea93021b8bc8f000ef5234251a7596d6b2f2967cc622de9d65fe"
+    },
+    {
+      "path": "collection-maison-gift-set.html",
+      "status": "changed",
+      "sha256": "a86dd0b6cf286e576aa208305b979869ef532ea8f156bfc94f2f9e0a977fef7d"
+    },
+    {
+      "path": "collection-maison-imprint.html",
+      "status": "changed",
+      "sha256": "3a3f2713d841045d47c8ca862afc8c80d110ddb6aa0f31d7d487a10b8f00f3a8"
+    },
+    {
+      "path": "collection-maison-notecards.html",
+      "status": "changed",
+      "sha256": "fb8ad47087e24e810f552d1a6cdf81d6d5df3aad1a42c14691497e4b0b7ffbce"
+    },
+    {
+      "path": "collection-maison-pen.html",
+      "status": "changed",
+      "sha256": "71c919776a7dc309322487669089d0cd54b7a5331bbd1f0ed872cc49b83fc41b"
+    },
+    {
+      "path": "collection-riviera-club.html",
+      "status": "changed",
+      "sha256": "7ba60a54f4f8f078c4dc7d02921190773edc7ac3df941c82536efaff58341b6c"
+    },
+    {
+      "path": "collection-signature-seal.html",
+      "status": "changed",
+      "sha256": "cdb32d36546e42de5586834897d9ce5b27da2e3ade2dc449cdc80ec11afe28b7"
+    },
+    {
+      "path": "collection-wardrobe.html",
+      "status": "changed",
+      "sha256": "226546562957e0432e07b12558555dfbe1df32c8d5a6d90b1cb967fca1a49a6a"
+    },
+    {
+      "path": "collection.html",
+      "status": "changed",
+      "sha256": "186b69d3457dcf8e3732eb3e50e9944692a3a38a2ee307929497eb15fca00e58"
+    },
+    {
+      "path": "contact.html",
+      "status": "changed",
+      "sha256": "dbc22c150d69d8e75b802dd640226ecdd849eca8be47be4fa6be3d12057462aa"
+    },
+    {
+      "path": "cookie-policy.html",
+      "status": "changed",
+      "sha256": "71aadc6b77f2cb1ac9285b853dfaaf53fe43c9ae8f7f06bab8e37f821e063d24"
+    },
+    {
+      "path": "destinations.html",
+      "status": "changed",
+      "sha256": "8d303435ebb24ac525ceb2a2b23fdde19a595ac86a39792957e0117ef108aad8"
+    },
+    {
+      "path": "dining.html",
+      "status": "changed",
+      "sha256": "38029b55d3c55289a966022e808c6b6657b286b08fb1e159220e637c72acc09c"
+    },
+    {
+      "path": "ethos.html",
+      "status": "changed",
+      "sha256": "9c1650d7740e06925905a00ab143e2a7536319eecf0a5af7fe73518612f00a76"
+    },
+    {
+      "path": "hotels.html",
+      "status": "changed",
+      "sha256": "07635e7b817199bbdc522a3167385a08d151a7066f946f5f62c946a7dadd1a35"
+    },
+    {
+      "path": "image-credits.html",
+      "status": "changed",
+      "sha256": "a3d11a4697060fecf6931b3491dfbeb04438bc959358bb27e93ae34766066484"
+    },
+    {
+      "path": "index.html",
+      "status": "changed",
+      "sha256": "043316dcf207bc31412cf3f8f82d0877aa0481fc20b46bf823ba0305c8d2eae9"
+    },
+    {
+      "path": "journal-arrival-sequence.html",
+      "status": "changed",
+      "sha256": "e9f2e9bba165b465f02e8a6012e70901753a96d06c24e1112b73d5d31cf36bdb"
+    },
+    {
+      "path": "journal-riviera-before-august.html",
+      "status": "changed",
+      "sha256": "c58cd36ad27455d5cb3d8f605c7e04b6e44e8935ab09658edc06afad35753319"
+    },
+    {
+      "path": "journal-villa-brief.html",
+      "status": "changed",
+      "sha256": "d78a34437de5546896c794b028ee16661ec4a6644acfb7ba18262cb4c5b75192"
+    },
+    {
+      "path": "journal-winter-priority.html",
+      "status": "changed",
+      "sha256": "9ea399b66fd946e3fdaed7c3ebcda59990f322c7cfd8aa987f54af4f3770f60a"
+    },
+    {
+      "path": "journal.html",
+      "status": "changed",
+      "sha256": "3630ec8b773afa0b56c90129d8a7b99450fdbe91a3276ffd6b436519dbcacf9a"
+    },
+    {
+      "path": "membership-enquiry.html",
+      "status": "changed",
+      "sha256": "c53c96b43949a4716575d3b915a1296980fe1ad90a7bfe57600d1d470ab7e71c"
+    },
+    {
+      "path": "membership.html",
+      "status": "changed",
+      "sha256": "15742c3509459b46f4719cd1658940847b7437952c055fe709c672cb83e57ea9"
+    },
+    {
+      "path": "planning-bespoke.html",
+      "status": "changed",
+      "sha256": "4e687823f233cc6ecd4fb241f61e0055a9fe8c2b1b4e758109e223db020ce82a"
+    },
+    {
+      "path": "planning-bundle.html",
+      "status": "changed",
+      "sha256": "8a18e470d8b3f44e9412dc937133c3132e5abd473e4582f1fd2487df2600e4c1"
+    },
+    {
+      "path": "planning-checkout.html",
+      "status": "changed",
+      "sha256": "6f5e0be030768ebf01ca4b798558a946df30ecbffefc747b5c81e4f4e5232643"
+    },
+    {
+      "path": "planning-concierge.html",
+      "status": "changed",
+      "sha256": "a2c988b59af6338e20f94afc17034dc70f98af4ec08db41f8c52293a74d15a1c"
+    },
+    {
+      "path": "planning-corporate.html",
+      "status": "changed",
+      "sha256": "73c2e0378874ef07061515293264b6698c7b4e626cb994c9fc135582aa4ee7ba"
+    },
+    {
+      "path": "planning-dining-events.html",
+      "status": "changed",
+      "sha256": "e2c41e67dd865aad526f2c767dcfd2b816bae5de442a4a89d8ae5dc9cfe3a907"
+    },
+    {
+      "path": "planning-ready-made.html",
+      "status": "changed",
+      "sha256": "5098168661e0f5858b3423b182271e73d38c82b142ba0712d111168c0495f043"
+    },
+    {
+      "path": "planning-services.html",
+      "status": "changed",
+      "sha256": "7fe2f965f67a2087b70d280aff212747bf6f3be72042a797112d55975a3bb317"
+    },
+    {
+      "path": "preference-questionnaire.html",
+      "status": "changed",
+      "sha256": "48315bd02ce8544767072a12bd1fa08ad70b2f638c77e2ea7411218804272027"
+    },
+    {
+      "path": "privacy.html",
+      "status": "changed",
+      "sha256": "68e31eface6173e8fa78995618be579dbab904466e91145279a448119554b6c9"
+    },
+    {
+      "path": "private-villas.html",
+      "status": "changed",
+      "sha256": "ef9e2c07f866cdc81891d9c04f93db17c44c28045f9d745fa8c8e214af196cec"
+    },
+    {
+      "path": "purchase-confirmation.html",
+      "status": "changed",
+      "sha256": "01ebc5a6e67dcf3686840efdcb666ef530ee0593cab482529d0d40e5ee694413"
+    },
+    {
+      "path": "rail-journeys.html",
+      "status": "changed",
+      "sha256": "dba5e2ed2c229d9455faaebb8438fdf0b49ac18b3828820785b4659d44baf069"
+    },
+    {
+      "path": "services.html",
+      "status": "changed",
+      "sha256": "3f33ecb762acab88c21ae676894e0ce77ab76d3fb8d9202fa3fdfd72564e3f60"
+    },
+    {
+      "path": "social-calendar.html",
+      "status": "changed",
+      "sha256": "56a46ffefbe8c272c3ffe37d25d03ca1812a46cd8523144784609a96e7255773"
+    },
+    {
+      "path": "terms-and-conditions.html",
+      "status": "changed",
+      "sha256": "1a04ad4342fe4c78f12cdfa366f9d23704a451fd179e2e2d078a7222f3f35078"
+    },
+    {
+      "path": "winter.html",
+      "status": "changed",
+      "sha256": "f32a8fd97bab7b8c6f6570e5b28a8b02de717c51090c1b7024bbbfc244cbd264"
+    }
+  ]
+}
