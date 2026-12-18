@@ -17,7 +17,7 @@
   if(state.editedSummary!==null)return state.editedSummary;
   const theme=guide.themes.find(([key])=>key===state.theme)?.[1];
   const cards=state.theme?guide.recommend(state).cards:[];
-  return ['Hello ZELRÔC PRIVÉ,','',theme?'What appeals to me: '+theme:'I would like to speak to your team.',state.mood?'Atmosphere: '+state.mood:'',state.month?'Preferred month: '+guide.months[Number(state.month)-1]:'Timing: open to suggestions',state.party?'Travelling: '+state.party:'',cards.length?'Starting points: '+cards.map(c=>c.title).join(', '):'',state.idea?'My idea: '+state.idea:'','', 'Please help me explore suitable options.'].filter((line,i,all)=>line!==''||i===1||i===all.length-2).join('\n');
+  return ['Hello ZELRÔC PRIVÉ,','',theme?'What appeals to me: '+theme:'I would like to speak to your team.',state.mood?'Atmosphere: '+state.mood:'',state.month?'Preferred month: '+guide.months[Number(state.month)-1]:'Timing: open to suggestions',state.party?'Travelling: '+state.party:'',cards.length?'Starting points: '+cards.map(c=>c.title).join(', '):'',state.idea?'My idea: '+state.idea:'','', 'Please recommend suitable options.'].filter((line,i,all)=>line!==''||i===1||i===all.length-2).join('\n');
  }
  function go(step,changes={}){history.push(JSON.parse(JSON.stringify(state)));state={...state,...changes,step,editedSummary:null};render();}
  function render(){

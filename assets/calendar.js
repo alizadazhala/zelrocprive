@@ -11,6 +11,8 @@ export function matchesEvent(event, filters, today) {
  if (filters.destination && event.destination !== filters.destination) return false;
  if (filters.interest && event.interest !== filters.interest) return false;
  if (filters.month) {
+   if(event.watchlist === 'true') return !event.usualMonths?.length || event.usualMonths.includes(filters.month);
+   if(event.undated === 'true') return false;
    const dates=event.dates || [];
    if (dates.length) return dates.some(date=> date >= today && date.startsWith(filters.month));
    const start=event.start.slice(0,7), end=event.end.slice(0,7);
@@ -24,7 +26,7 @@ if (typeof document !== 'undefined') {
  const cards=[...document.querySelectorAll('[data-event]')];
  const upcoming=document.querySelector('[data-upcoming-events]');
  const archive=document.querySelector('[data-archived-events]');
- const data=card=>({...card.dataset,dates:JSON.parse(card.dataset.dates)});
+ const data=card=>({...card.dataset,dates:JSON.parse(card.dataset.dates),usualMonths:JSON.parse(card.dataset.usualMonths||'[]')});
  function update() {
   const today=calendarToday();
   const filters=Object.fromEntries(new FormData(form));
@@ -33,7 +35,7 @@ if (typeof document !== 'undefined') {
    const event=data(card);
    if(isPast(event,today)) {
     archive.append(card);card.hidden=false;past++;
-    card.querySelector('.event-links .button')?.remove();
+    const action=card.querySelector('.event-links .button');if(action) action.textContent='Plan a future edition';
     continue;
    }
    upcoming.append(card);
@@ -42,7 +44,7 @@ if (typeof document !== 'undefined') {
   }
   document.querySelector('[data-event-archive]').hidden=!past;
   document.querySelector('[data-calendar-empty]').hidden=!!count;
-  document.querySelector('[data-calendar-status]').textContent=`${count} upcoming ${count===1?'occasion':'occasions'}${past?` · ${past} archived`:''}. Availability is confirmed personally.`;
+  document.querySelector('[data-calendar-status]').textContent=`${count} upcoming ${count===1?'occasion':'occasions'}${past?` · ${past} archived`:''}. Share your preferences with our team.`;
  }
  form.addEventListener('submit',event=>event.preventDefault());
  form.addEventListener('change',update);

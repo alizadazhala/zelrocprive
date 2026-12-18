@@ -2,8 +2,6 @@
   "version": "2026-12-10",
   "currency": "GBP",
   "companyNumber": "17194782",
-  "vatStatus": "registered",
-  "vatNumber": null,
   "retentionEnquiriesMonths": 6,
   "retentionClientRecordsYears": 6,
   "legalApproved": false,
@@ -59,7 +57,7 @@
       "title": "Bespoke Itinerary",
       "priceLabel": "£595",
       "preview": "Up to 10 days, 2 destinations and 4 travellers. Delivered in 7 working days after your questionnaire; 1 revision.",
-      "delivery": "Confirmation pack immediately after verified payment. Finished itinerary within 7 working days of a complete questionnaire; the delivery date is confirmed in writing. One revision round.",
+      "delivery": "Service summary immediately after verified payment. Finished itinerary within 7 working days of a complete questionnaire; the delivery date is agreed in writing. One revision round.",
       "mode": "bespoke",
       "variants": [
         {
@@ -77,14 +75,14 @@
         "Day-by-day logistics and practical checklists",
         "Seven working days after your questionnaire; one revision"
       ],
-      "personalNote": "A particular place, pace or experience? Tell us what you would like us to explore."
+      "personalNote": "A particular place, pace or experience? Tell us what you would like us to recommend."
     },
     {
       "id": "dining-events",
       "title": "Dining & Events",
       "priceLabel": "£200 single fix / £350 full planning",
       "preview": "One table or tasting, or a considered dining and events plan. Shaped around your trip or occasion.",
-      "delivery": "Confirmation pack immediately after verified payment. The agreed planning scope and delivery date are confirmed in writing before payment.",
+      "delivery": "Service summary immediately after verified payment. The agreed planning scope and delivery date are agreed in writing before payment.",
       "mode": "bespoke",
       "variants": [
         {
@@ -105,7 +103,7 @@
         "One table or tasting, or a full dining and events plan",
         "Options shaped around your taste, budget and occasion",
         "Supplier reservation links and practical timing",
-        "Your agreed scope and delivery date confirmed in writing"
+        "Your agreed scope and delivery date agreed in writing"
       ],
       "personalNote": "A favourite cuisine, a surprise evening or a celebration—tell us what you have in mind."
     },
@@ -113,8 +111,8 @@
       "id": "corporate",
       "title": "Corporate Travel",
       "priceLabel": "Price on request",
-      "preview": "Planning for a 3–4 day business trip. Four-star and luxury options; your fee is confirmed in writing before payment.",
-      "delivery": "Confirmation pack immediately after verified payment. The scope, final fee and delivery date are agreed in writing before payment.",
+      "preview": "Planning for a 3–4 day business trip. Four-star and luxury options; your fee is agreed in writing before payment.",
+      "delivery": "Service summary immediately after verified payment. The scope, final fee and delivery date are agreed in writing before payment.",
       "mode": "quote",
       "variants": [
         {
@@ -132,14 +130,14 @@
         "Dining and practical arrangements around your working day",
         "Your scope, fee and delivery date agreed in writing"
       ],
-      "personalNote": "Share your schedule and priorities; we will explore suitable options around them."
+      "personalNote": "Share your schedule and priorities; we will recommend suitable options around them."
     },
     {
       "id": "concierge",
       "title": "On-Trip Concierge",
-      "priceLabel": "Add-on only",
+      "priceLabel": "Add concierge support to your itinerary.",
       "preview": "Personal help by message throughout your chosen days. Available alongside an agreed planning service.",
-      "delivery": "Confirmation pack immediately after verified payment, confirming your start/end dates, contact instructions, agreed coverage and service hours.",
+      "delivery": "Service summary immediately after verified payment, with your start/end dates, contact instructions, agreed coverage and service hours.",
       "mode": "addon",
       "variants": [
         {
@@ -185,7 +183,7 @@
       "title": "Itinerary + Concierge Bundle",
       "priceLabel": "£850 / £1,020 / £1,190",
       "preview": "Bespoke planning and concierge for your whole 3, 5 or 7-day trip. One total, with one personal point of contact.",
-      "delivery": "Confirmation pack immediately after verified payment. Bespoke itinerary delivered within 7 working days of your complete questionnaire, with one revision round. Concierge throughout the agreed trip dates.",
+      "delivery": "Service summary immediately after verified payment. Bespoke itinerary delivered within 7 working days of your complete questionnaire, with one revision round. Concierge throughout the agreed trip dates.",
       "mode": "bundle",
       "variants": [
         {
@@ -217,6 +215,5 @@
       ],
       "personalNote": "From your first idea to requests while you are away, tell us what matters to you."
     }
-  ],
-  "pricesIncludeVAT": true
+  ]
 }

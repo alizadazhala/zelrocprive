@@ -2913,3 +2913,6 @@ body:has(.privacy-dialog[open]) .contact-dock,body:has(.privacy-dialog[open]) .c
 @media(max-width:360px){.arrival-hero--service-first{padding-top:106px}.arrival-hero--service-first h1{font-size:39px;margin-bottom:12px}.arrival-hero--service-first .eyebrow{margin-bottom:10px}.arrival-hero--service-first .arrival-hero__intro{margin-bottom:14px}.home-service-links{margin-bottom:16px}}
 @media(max-width:600px){.arrival-hero--service-first .button{display:none}}
 .service-region-note{font-size:14px!important;line-height:1.6;letter-spacing:.02em}
+
+/* Discreet, accessible practical notes preserve venue restrictions beside legal information. */
+.footer-practical-notes{max-width:80rem;margin:1.5rem auto 0;padding:1rem 0;border-top:1px solid currentColor;font-size:14px;line-height:1.65;opacity:.85}.footer-practical-notes summary{min-height:44px;display:flex;align-items:center;cursor:pointer}.footer-practical-notes[open]{max-height:50vh;overflow:auto}.footer-practical-notes p{max-width:76ch;margin:.75rem 0}.event-access h3,.event-surroundings h3{font-size:1.15rem;margin:1.2rem 0 .5rem}.calendar-legal{font-size:14px;line-height:1.65}
