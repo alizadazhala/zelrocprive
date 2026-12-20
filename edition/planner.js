@@ -43,7 +43,7 @@ function show(n){
   line('p','After we verify payment, our team contacts you for detailed preferences and begins research. No booking or payment is made on this page.');
   enquire.textContent=result.route==='standard'?'Request service confirmation':'Request a personal proposal';
   line('p','Continue to our general enquiry form. Only the service name carries over. Your answers remain on this page. We will contact you personally to discuss the details.');
-  enquire.href='contact.html?context='+encodeURIComponent(v.p.title+' · '+v.label)+'#private-enquiry';
+  enquire.href='contact.html?kind='+encodeURIComponent(v.p.id==='dining-events'&&v.id==='dining-full'?'Private Celebration':v.p.title)+'&context='+encodeURIComponent(v.p.title+' · '+v.label)+'#private-enquiry';
  }
  sections[n].querySelector('h2').focus();
 }

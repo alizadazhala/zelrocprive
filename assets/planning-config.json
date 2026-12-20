@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10",
+  "version": "2026-12-20",
   "currency": "GBP",
   "companyNumber": "17194782",
   "retentionEnquiriesMonths": 6,
@@ -19,9 +19,9 @@
   "products": [
     {
       "id": "ready-made",
-      "title": "Ready-Made Itinerary",
+      "title": "The Travel Edit",
       "priceLabel": "£250",
-      "preview": "A fixed-destination PDF, for its stated dates. Instant download and email after verified payment.",
+      "preview": "Ready-made destination itineraries · 65+ countries",
       "delivery": "Instant PDF download and email after verified payment, with Terms & Conditions, booking checklist and supplier payment guidance.",
       "mode": "digital",
       "variants": [
@@ -54,9 +54,9 @@
     },
     {
       "id": "bespoke",
-      "title": "Bespoke Itinerary",
-      "priceLabel": "£595",
-      "preview": "Up to 10 days, 2 destinations and 4 travellers. Delivered in 7 working days after your questionnaire; 1 revision.",
+      "title": "Your Personal Journey",
+      "priceLabel": "From £595",
+      "preview": "A personal itinerary shaped around your interests",
       "delivery": "Service summary immediately after verified payment. Finished itinerary within 7 working days of a complete questionnaire; the delivery date is agreed in writing. One revision round.",
       "mode": "bespoke",
       "variants": [
@@ -79,22 +79,22 @@
     },
     {
       "id": "dining-events",
-      "title": "Dining & Events",
-      "priceLabel": "£200 single fix / £350 full planning",
-      "preview": "One table or tasting, or a considered dining and events plan. Shaped around your trip or occasion.",
+      "title": "The Occasion",
+      "priceLabel": "From £200",
+      "preview": "Dining, entertainment and private celebrations from £500",
       "delivery": "Service summary immediately after verified payment. The agreed planning scope and delivery date are agreed in writing before payment.",
       "mode": "bespoke",
       "variants": [
         {
           "id": "dining-single",
-          "label": "Single fix",
+          "label": "Individual Request · from",
           "amountGBP": 200,
           "revolutPaymentLink": null
         },
         {
           "id": "dining-full",
-          "label": "Full planning",
-          "amountGBP": 350,
+          "label": "Private Celebration · from",
+          "amountGBP": 500,
           "revolutPaymentLink": null
         }
       ],
@@ -110,8 +110,8 @@
     {
       "id": "corporate",
       "title": "Corporate Travel",
-      "priceLabel": "Price on request",
-      "preview": "Planning for a 3–4 day business trip. Four-star and luxury options; your fee is agreed in writing before payment.",
+      "priceLabel": "By proposal",
+      "preview": "Business travel, meetings and hospitality",
       "delivery": "Service summary immediately after verified payment. The scope, final fee and delivery date are agreed in writing before payment.",
       "mode": "quote",
       "variants": [
@@ -135,8 +135,8 @@
     {
       "id": "concierge",
       "title": "On-Trip Concierge",
-      "priceLabel": "Add concierge support to your itinerary.",
-      "preview": "Personal help by message throughout your chosen days. Available alongside an agreed planning service.",
+      "priceLabel": "From £95",
+      "preview": "Add personal support to an agreed itinerary",
       "delivery": "Service summary immediately after verified payment, with your start/end dates, contact instructions, agreed coverage and service hours.",
       "mode": "addon",
       "variants": [
@@ -180,9 +180,9 @@
     },
     {
       "id": "bundle",
-      "title": "Itinerary + Concierge Bundle",
-      "priceLabel": "£850 / £1,020 / £1,190",
-      "preview": "Bespoke planning and concierge for your whole 3, 5 or 7-day trip. One total, with one personal point of contact.",
+      "title": "The Private Journey",
+      "priceLabel": "From £850",
+      "preview": "Personal travel design with support while you travel",
       "delivery": "Service summary immediately after verified payment. Bespoke itinerary delivered within 7 working days of your complete questionnaire, with one revision round. Concierge throughout the agreed trip dates.",
       "mode": "bundle",
       "variants": [

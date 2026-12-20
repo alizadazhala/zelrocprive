@@ -27,6 +27,13 @@
     orderPage.textContent='Payment verified. '+(order.confirmationEmailSent===true?'Your confirmation email has been sent.':'Your confirmation email is being prepared; contact us if it does not arrive.');
     const confirmed=$('[data-confirmed-order]');if(confirmed){confirmed.hidden=false;$('[data-confirmed-delivery]').textContent=p.delivery;const links=$('[data-order-downloads]');for(const file of order.downloads||[]){const u=new URL(file.url,location.origin);if(u.origin!==location.origin||!u.pathname.startsWith('/api/planning/download/'))continue;const li=document.createElement('li'),a=document.createElement('a');a.href=u.href;a.textContent=String(file.label||'Your document');li.append(a);links.append(li);}const q=$('[data-questionnaire-link]');q.hidden=!['bespoke','bundle','quote'].includes(p.mode);q.href='preference-questionnaire.html#order='+encodeURIComponent(token);}
     const questionnaire=$('[data-preference-form]');if(questionnaire&&['bespoke','bundle','quote'].includes(p.mode)){
+     const syncDeclaration=()=>{
+      const required=questionnaire.elements.international.value==='Yes';
+      questionnaire.querySelector('[data-declaration]').hidden=!required;
+      questionnaire.elements.insurance.disabled=!required;
+     };
+     questionnaire.elements.international.addEventListener('change',syncDeclaration);
+     syncDeclaration();
      questionnaire.hidden=false;questionnaire.addEventListener('submit',async e=>{e.preventDefault();const status=$('[data-preference-status]'),button=questionnaire.querySelector('button[type=submit]');if(!questionnaire.reportValidity())return;const data=Object.fromEntries(new FormData(questionnaire));if(data.needs?.trim()&&!data.sensitiveConsent){status.textContent='Please confirm your consent before sharing dietary or accessibility information, or leave that field empty.';return;}button.disabled=true;try{const result=await request('/preferences',data,token);if(result.accepted!==true)throw Error('We could not confirm receipt. Please try again.');status.textContent='Your preferences have been received. '+(typeof result.deliveryDate==='string'?'Your confirmed delivery date: '+result.deliveryDate:'We will confirm your delivery date personally.');}catch(err){status.textContent=err.message;button.disabled=false;}});
     }
    }catch(err){orderPage.textContent=err.message;}

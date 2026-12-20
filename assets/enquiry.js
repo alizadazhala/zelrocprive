@@ -14,6 +14,7 @@
       `Destination(s) / locations: ${value('destination') || 'Please help me choose'}`,
       `Dates / approximate timing: ${value('dates') || 'Not decided yet'}`,
       `Date flexibility: ${value('flexibility') || 'Not decided yet'}`, '',
+      ...Object.entries({channel:'Preferred contact',callTime:'Call time and zone',occasion:'Occasion',city:'Event city',eventDate:'Celebration date',guests:'Guests',styleChoice:'Style',wishes:'Wishes',surprise:'Surprises',budget:'Experience budget'}).filter(([key])=>value(key)).map(([key,label])=>label+' — '+value(key)),
       'OUR GROUP',
       `Adults: ${adults || 'To confirm'}`,
       `Children: ${children || (adults ? 'None indicated — to confirm' : 'To confirm')}`,
@@ -43,7 +44,7 @@
     const response = await fetcher('https://formsubmit.co/ajax/info@zelrocprive.com', {
       method: 'POST', headers: {'Content-Type':'application/json', 'Accept':'application/json'},
       credentials: 'omit', cache: 'no-store', referrerPolicy: 'strict-origin-when-cross-origin',
-      body: JSON.stringify({name:guest.name, email:guest.email, phone:guest.phone, _replyto:guest.email,
+      body: JSON.stringify({name:guest.name, email:guest.email, phone:guest.phone, _replyto:guest.email||undefined,
         _url:'https://zelrocprive.com/contact.html',
         _subject:'ZELRÔC PRIVÉ — '+email.subject.replace(/[\r\n]+/g, ' '), message:email.body, _template:'table'}), signal
     });
@@ -101,9 +102,25 @@
     const note = form.querySelector('[data-enquiry-context]');
     note.hidden = false; note.textContent = `Your starting point: ${context}`;
   }
+  const f=form.elements;
+  let delivered=false;
+  function syncFields(){
+    const method=f.channel.value, call=method==='Personal phone call', wa=method==='WhatsApp message';
+    f.email.required=method==='Email correspondence';
+    f.phone.required=call||wa;
+    f.phone.setCustomValidity('');
+    f.callTime.disabled=form.querySelector('#call').hidden=!call;
+    f.whatsapp.disabled=form.querySelector('#wa').hidden=!wa;
+    f.whatsapp.required=wa;
+    const party=form.querySelector('#party');
+    party.hidden=party.disabled=!['Private Celebration','The Occasion'].includes(nature.value);
+  }
+  syncFields();
+  form.addEventListener('change',syncFields);
   function invalidate() {
+    if(delivered)return;
     if (sending) return;
-    status.textContent = ''; button.disabled = false; button.textContent = 'Send Enquiry';
+    status.textContent = ''; button.disabled = false; button.textContent = 'Submit Your Private Enquiry';
     if (recovery && !recovery.hidden) {
       prepareRecovery(buildEnquiryEmail(new FormData(form), context));
       if (copyStatus) copyStatus.textContent = '';
@@ -119,10 +136,10 @@
   form.addEventListener('change', invalidate);
   form.addEventListener('submit', async event => {
     event.preventDefault();
-    if (sending || button.disabled) return;
+    if (delivered || sending || button.disabled) return;
     for (const field of form.querySelectorAll('[required]')) field.setCustomValidity(field.value.trim() ? '' : 'Please complete this field.');
     const phone=form.elements.phone, digits=phone.value.replace(/\D/g,'');
-    if(digits.length<7||digits.length>15||!/^[+0-9 ()\-./]+$/.test(phone.value)) phone.setCustomValidity('Please enter a mobile number with country code, using 7–15 digits.');
+    if(phone.value && (!/^\+[1-9][0-9 ()-]+$/.test(phone.value.trim())||digits.length<7||digits.length>15)) phone.setCustomValidity('Include + and your country code, followed by your number.');
     if (!form.reportValidity()) return;
     const data = new FormData(form);
     // Honeypot is deliberately excluded from the message and service payload.
@@ -138,7 +155,11 @@
     const timeout = setTimeout(() => controller.abort(), 30000);
     try {
       await sendEnquiry(email, {name:String(data.get('name')).trim(),email:String(data.get('email')).trim(),phone:String(data.get('phone')).trim()}, root.fetch.bind(root), controller.signal);
-      status.textContent = 'Thank you. Your enquiry has been submitted to our delivery service. We will reply personally to your email address.';
+      delivered=true;
+      status.textContent=['Your Journey Begins Here.', 'Thank you, '+data.get('name')+'. Our delivery service has accepted your enquiry.',[data.get('nature'),data.get('city')||data.get('destination'),data.get('occasion'),data.get('channel')].filter(Boolean).join(' · '),'Our team will be in touch personally through your preferred channel to discuss your experience and the next steps.'].join('\n\n');
+      const home=document.createElement('a');
+      home.href='index.html';home.textContent='Return home →';status.after(home);
+      status.focus();
       button.textContent = 'Enquiry Submitted';
     } catch (error) {
       const reasons = {
@@ -154,7 +175,7 @@
       button.disabled = false; button.textContent = 'Try Again';
     } finally {
       clearTimeout(timeout); sending = false; form.removeAttribute('aria-busy');
-      fields.forEach(field => field.disabled = false);
+      if(!delivered)fields.forEach(field => field.disabled = false);
     }
   });
 })(typeof window === 'undefined' ? globalThis : window);
