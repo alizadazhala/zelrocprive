@@ -3,7 +3,7 @@
   <head><script>if(new URLSearchParams(location.search).get("embed")==="1"&&parent!==window)document.documentElement.classList.add("enquiry-embedded");</script>
     <meta charset="utf-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src-attr 'none'; script-src 'self' https://*.crisp.chat 'sha256-0wrF/Hzbhx71RRKvJuLLlQKi52Co49tw2r6kBY4PvYE=' 'sha256-D5A/giBtqTAX4kpiWZO3nwjYNPYFilxh5Ev+e645EpA='; style-src 'self' 'unsafe-inline' https://*.crisp.chat; img-src 'self' data: blob: https://*.crisp.chat; font-src 'self' data: https://*.crisp.chat; media-src 'self' blob: https://*.crisp.chat; frame-src 'self' https://*.crisp.chat https://*.crisp.help; worker-src 'self' blob: https://*.crisp.chat; connect-src 'self' https://formsubmit.co https://*.crisp.chat wss://*.relay.crisp.chat wss://*.relay.rescue.crisp.chat; form-action 'self' https://formsubmit.co; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src-attr 'none'; script-src 'self' https://*.crisp.chat 'sha256-0wrF/Hzbhx71RRKvJuLLlQKi52Co49tw2r6kBY4PvYE=' 'sha256-D5A/giBtqTAX4kpiWZO3nwjYNPYFilxh5Ev+e645EpA='; style-src 'self' 'unsafe-inline' https://*.crisp.chat; img-src 'self' data: blob: https://*.crisp.chat; font-src 'self' data: https://*.crisp.chat; media-src 'self' blob: https://*.crisp.chat; frame-src 'self' https://*.crisp.chat https://*.crisp.help; worker-src 'self' blob: https://*.crisp.chat; connect-src 'self' https://zelroc-mail.alizadazhala.workers.dev https://*.crisp.chat wss://*.relay.crisp.chat wss://*.relay.rescue.crisp.chat; form-action 'self'; upgrade-insecure-requests">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Your Enquiry | ZELRÔC PRIVÉ</title>
     <meta name="description" content="Begin a private enquiry with ZELRÔC PRIVÉ for bespoke travel, personal concierge, reservations, lifestyle assistance or the Collection. Your Time. Our Priority.">
@@ -93,7 +93,7 @@
     <div class="mobile-panel" id="mobile-navigation" data-mobile-panel role="dialog" aria-modal="true" aria-label="Navigation" inert><button class="mobile-close" type="button" data-mobile-close aria-label="Close menu"><span aria-hidden="true">&times;</span> <span>Close menu</span></button><nav aria-label="Mobile navigation"><a href="index.html">Home</a><a href="planning-services.html">Our Services</a><a href="destinations.html">Destinations &amp; Stays</a><div class="menu-enquiry menu-enquiry--phone"><a class="button" href="contact.html#private-enquiry">Begin Your Enquiry ↗</a> <a class="button" href="request-a-call.html">Request a call</a></div><a href="dining.html">Experiences</a><a href="membership.html">Membership</a><a href="journal.html">Travel Notes</a><a href="ethos.html">About Us</a><div class="menu-enquiry menu-enquiry--wide"><a class="button" href="contact.html#private-enquiry">Begin Your Enquiry ↗</a> <a class="button" href="request-a-call.html">Request a call</a></div></nav></div>
     <!-- END MOBILE-PANEL -->
 
-    <main id="main-content" tabindex="-1"><section class="section enquiry-only"><div class="section__inner"><form class="contact-form" id="private-enquiry" action="https://formsubmit.co/info@zelrocprive.com" method="post" data-contact-form aria-describedby="enquiry-delivery-note">
+    <main id="main-content" tabindex="-1"><section class="section enquiry-only"><div class="section__inner"><form class="contact-form" id="private-enquiry" action="/contact.html" method="post" data-contact-form aria-describedby="enquiry-delivery-note">
             <p class="eyebrow">Your enquiry</p>
             <h1 class="enquiry-form-title">Begin Your Private Journey</h1>
             <p class="form-note">Tell us a little about what you envision. Our team will personally explore the possibilities with you.</p>
@@ -126,14 +126,14 @@
             </div></fieldset>
             <div class="enquiry-preferences"><div class="field"><label for="cuisines">Cuisines or dining atmosphere <span>(optional)</span></label><input id="cuisines" name="cuisines" maxlength="300" placeholder="Italian, Georgian, plant-based, a quiet table or an evening with music"></div><div class="field"><label for="stay">Accommodation preferences</label><input id="stay" name="stay" maxlength="240" placeholder="A hotel with a view, connecting rooms, a private villa…"></div><div class="field"><label for="requirements">Dietary, access or other practical needs</label><textarea id="requirements" name="requirements" rows="2" maxlength="800" placeholder="Share only what you would like us to take into account."></textarea></div><div class="field"><label for="company">Company <span>(for a professional enquiry)</span></label><input id="company" name="company" autocomplete="organization" maxlength="160"></div></div>
             </div></details>
-            <p class="form-note" id="enquiry-delivery-note">Your enquiry is sent to info@zelrocprive.com through our form delivery service, FormSubmit. Discretion and personal attention at every step. We use your chosen contact details to respond to and coordinate your request, not to subscribe you to marketing. Please avoid passport, payment or other sensitive details. <a href="privacy.html">Privacy &amp; your details</a>.</p>
-            <button class="button" type="submit">Submit Your Private Enquiry</button>
+            <p class="form-note" id="enquiry-delivery-note">Your enquiry is sent to info@zelrocprive.com through our Cloudflare endpoint and Microsoft 365. Discretion and personal attention at every step. We use your chosen contact details to respond to and coordinate your request, not to subscribe you to marketing. Please avoid passport, payment or other sensitive details. <a href="privacy.html">Privacy &amp; your details</a>.</p>
+            <button disabled class="button" type="submit">Submit Your Private Enquiry</button>
             <p class="form-status" tabindex="-1" data-form-status role="status" aria-live="polite"></p>
             <section class="enquiry-recovery" data-enquiry-recovery hidden aria-label="Other ways to send your enquiry"><h2>Let’s keep your enquiry moving.</h2><p>Your details have been kept on this page. You can copy the complete enquiry into chat, or open it as an email draft.</p><div class="enquiry-recovery__actions"><button type="button" class="button" data-enquiry-copy-button>Copy my enquiry</button><a class="button" data-enquiry-email-fallback href="mailto:info@zelrocprive.com">Open email draft</a><a class="button" data-crisp-open href="https://go.crisp.chat/chat/embed/?website_id=61ecae3f-f1da-4bb8-b57f-42809a607fed">Chat with our team · 24/7</a></div><p data-enquiry-copy-status role="status" aria-live="polite"></p><details><summary>Read or copy my enquiry</summary><textarea data-enquiry-copy aria-label="Your complete enquiry" rows="8" readonly></textarea></details><p class="form-note">An email draft or copied text is not sent until you press Send in your email app or chat.</p></section>
             <input type="hidden" name="_url" value="https://zelrocprive.com/contact.html">
             <div class="enquiry-honeypot" aria-hidden="true"><label for="enquiry-website">Leave this field empty</label><input id="enquiry-website" name="_honey" tabindex="-1" autocomplete="off"></div>
             <input type="hidden" name="_subject" value="ZELRÔC PRIVÉ — Website Enquiry">
-            <noscript><p class="form-note">Press Submit Your Private Enquiry to submit securely through our form delivery service. You can also email <a href="mailto:info@zelrocprive.com">info@zelrocprive.com</a>.</p></noscript>
+            <noscript>Please enable JavaScript or email info@zelrocprive.com.</noscript>
           </form><p class="enquiry-assistance">Require assistance? Email <a href="mailto:info@zelrocprive.com">info@zelrocprive.com</a>.</p></div></section></main>
 
     <!-- BEGIN FOOTER -->
@@ -168,6 +168,6 @@
 <script src="assets/journeys.js?v=20261210-worldwide-1" defer></script>
     <!-- END FOOTER -->
     <script src="assets/site.js?v=20261217-copy-events-1"></script>
-    <script src="assets/enquiry.js?v=20261220"></script>
+    <script src="assets/form-delivery.js?v=20261222-graph1"></script><script src="assets/enquiry.js?v=20261222-graph1"></script>
   </body>
 </html>

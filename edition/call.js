@@ -14,22 +14,25 @@ form.addEventListener('submit',async event=>{
  if(!form.reportValidity())return;
  button.disabled=true;
  form.setAttribute('aria-busy','true');
+ button.textContent='Sending…';
  error.textContent='';
+ const delay=setTimeout(()=>{button.textContent='Sending… Please keep this page open';},8000);
+ const inputs=[client,code,number];
+ inputs.forEach(input=>input.readOnly=true);
  try{
-  const response=await fetch('https://formsubmit.co/ajax/info@zelrocprive.com',{
-   method:'POST',credentials:'omit',headers:{'Content-Type':'application/json',Accept:'application/json'},
-   body:JSON.stringify({name,phone:'+'+prefix+national,submitted_utc:new Date().toISOString(),
-    _subject:'ZELRÔC PRIVÉ — Request a call',_template:'table',_url:'https://zelrocprive.com/request-a-call.html'}),
-   signal:AbortSignal.timeout(30000)
-  });
-  const data=await response.json();
-  if(!response.ok||![true,'true'].includes(data.success)||/activat|confirm your email/i.test(data.message||''))throw Error();
+  await window.submitZelrocForm('request-call',{name,code:'+'+prefix,number:national,website:form.elements.website.value});
   form.reset();
   document.querySelector('#request-panel').hidden=true;
   const thanks=document.querySelector('#call-thanks');
   thanks.hidden=false;thanks.focus();
- }catch{
-  error.textContent='We could not confirm receipt. Please try again shortly.';
+ }catch(problem){
+  const reason=problem.name==='AbortError'?'The delivery service did not respond in time.':
+   problem.code==='invalid'?'Please check your name and phone number.':
+   problem.code==='busy'?'The delivery service is busy.':'The delivery service is unavailable.';
+  error.textContent='We could not confirm your call request. '+reason+' Please try again later or contact info@zelrocprive.com.';
+  inputs.forEach(input=>input.readOnly=false);
+  button.textContent='Request a call';
   button.disabled=false;
- }finally{form.removeAttribute('aria-busy')}
+ }finally{clearTimeout(delay);form.removeAttribute('aria-busy')}
 });
+if(window.submitZelrocForm)button.disabled=false;

@@ -1,4 +1,3 @@
-/* Enquiries are submitted directly through FormSubmit; no credentials live in the browser. */
 (function (root) {
   function buildEnquiryEmail(data, context = '') {
     const value = name => String(data.get(name) || '').trim();
@@ -34,29 +33,8 @@
     ].join('\n');
     return {subject, body, href: `mailto:info@zelrocprive.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`};
   }
-  function deliveryError(code) {
-    const error = new Error('Delivery was not confirmed.');
-    error.code = code;
-    return error;
-  }
-  async function sendEnquiry(email, guest, fetcher = root.fetch.bind(root), signal) {
-    // Provide an explicit public form URL: privacy settings and local previews may omit Referer.
-    const response = await fetcher('https://formsubmit.co/ajax/info@zelrocprive.com', {
-      method: 'POST', headers: {'Content-Type':'application/json', 'Accept':'application/json'},
-      credentials: 'omit', cache: 'no-store', referrerPolicy: 'strict-origin-when-cross-origin',
-      body: JSON.stringify({name:guest.name, email:guest.email, phone:guest.phone, _replyto:guest.email||undefined,
-        _url:'https://zelrocprive.com/contact.html',
-        _subject:'ZELRÔC PRIVÉ — '+email.subject.replace(/[\r\n]+/g, ' '), message:email.body, _template:'table'}), signal
-    });
-    let result;
-    try { result = await response.json(); } catch { throw deliveryError(response.status === 429 ? 'busy' : 'service'); }
-    const message = String(result?.message || '');
-    if (/activat|actived|confirm your email/i.test(message)) throw deliveryError('activation');
-    if (/referer|referrer|web server|browsed as html/i.test(message)) throw deliveryError('origin');
-    if (/captcha|robot|spam/i.test(message)) throw deliveryError('verification');
-    if (response.status === 429) throw deliveryError('busy');
-    if (!response.ok || !(result?.success === true || result?.success === 'true')) throw deliveryError('service');
-    return result;
+  function sendEnquiry(email,guest) {
+    return root.submitZelrocForm('enquiry',{...guest,message:email.body});
   }
   root.ZelrocEnquiry = {buildEnquiryEmail, sendEnquiry};
   if (typeof document === 'undefined') return;
@@ -151,21 +129,20 @@
     fields.forEach(field => field.disabled = true);
     if (recovery) recovery.hidden = true;
     status.textContent = 'Sending your enquiry…';
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 30000);
+    const delay=setTimeout(()=>{status.textContent='Still sending your enquiry. Please keep this page open.';},8000);
     try {
-      await sendEnquiry(email, {name:String(data.get('name')).trim(),email:String(data.get('email')).trim(),phone:String(data.get('phone')).trim()}, root.fetch.bind(root), controller.signal);
+      await sendEnquiry(email, {channel:data.get('channel'),website:data.get('_honey')||'',name:String(data.get('name')).trim(),email:String(data.get('email')).trim(),phone:String(data.get('phone')).trim()});
       delivered=true;
-      status.textContent=['Your Journey Begins Here.', 'Thank you, '+data.get('name')+'. Our delivery service has accepted your enquiry.',[data.get('nature'),data.get('city')||data.get('destination'),data.get('occasion'),data.get('channel')].filter(Boolean).join(' · '),'Our team will be in touch personally through your preferred channel to discuss your experience and the next steps.'].join('\n\n');
+      status.textContent=['Your Journey Begins Here.', 'Thank you, '+data.get('name')+'. Microsoft 365 has accepted your enquiry for delivery.',[data.get('nature'),data.get('city')||data.get('destination'),data.get('occasion'),data.get('channel')].filter(Boolean).join(' · '),'Our team will be in touch personally through your preferred channel to discuss your experience and the next steps.'].join('\n\n');
       const home=document.createElement('a');
       home.href='index.html';home.textContent='Return home →';status.after(home);
       status.focus();
       button.textContent = 'Enquiry Submitted';
     } catch (error) {
       const reasons = {
-        activation: 'Our enquiry delivery service needs an inbox confirmation.',
-        origin: 'The delivery service could not verify this page.',
-        verification: 'The delivery service requested additional verification.',
+        invalid: 'Please check your contact details.',
+        unavailable: 'Online delivery is temporarily unavailable.',
+        size: 'Please shorten your message.',
         busy: 'The delivery service is receiving too many requests.',
         service: 'The delivery service did not accept this enquiry.'
       };
@@ -174,8 +151,9 @@
       prepareRecovery(email);
       button.disabled = false; button.textContent = 'Try Again';
     } finally {
-      clearTimeout(timeout); sending = false; form.removeAttribute('aria-busy');
+      clearTimeout(delay); sending = false; form.removeAttribute('aria-busy');
       if(!delivered)fields.forEach(field => field.disabled = false);
     }
   });
 })(typeof window === 'undefined' ? globalThis : window);
+if(window.submitZelrocForm)document.querySelector('#private-enquiry button[type=submit]').disabled=false;
