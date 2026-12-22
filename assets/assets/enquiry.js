@@ -1,4 +1,4 @@
-/* Enquiries are submitted directly through FormSubmit; no credentials live in the browser. */
+/* Use the current website enquiry page; no credentials live in the browser. */
 (function (root) {
   function buildEnquiryEmail(data, context = '') {
     const value = name => String(data.get(name) || '').trim();
@@ -33,17 +33,9 @@
     ].join('\n');
     return {subject, body, href: `mailto:info@zelrocprive.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`};
   }
-  async function sendEnquiry(email, guest, fetcher = root.fetch.bind(root), signal) {
-    const response = await fetcher('https://formsubmit.co/ajax/info@zelrocprive.com', {
-      method: 'POST', headers: {'Content-Type':'application/json', 'Accept':'application/json'},
-      body: JSON.stringify({name:guest.name, email:guest.email, _replyto:guest.email,
-        _subject:'ZELRÔC PRIVÉ — '+email.subject, message:email.body, _template:'table'}), signal
-    });
-    const result = await response.json();
-    if (!response.ok || !(result.success === true || result.success === 'true') || /activat|confirm your email/i.test(result.message || '')) {
-      throw new Error('Delivery was not confirmed.');
-    }
-    return result;
+  async function sendEnquiry() {
+    location.replace('/contact.html#private-enquiry');
+    throw new Error('Use the current enquiry page.');
   }
   root.ZelrocEnquiry = {buildEnquiryEmail, sendEnquiry};
   if (typeof document === 'undefined') return;
