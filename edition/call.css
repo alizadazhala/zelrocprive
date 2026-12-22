@@ -13,3 +13,33 @@
 .call-card [hidden]{display:none}
 .call-card button:disabled{opacity:.65}
 .call-card [role=alert]:empty{display:none}
+
+/* Keep both contact and planning actions visible when navigation collapses. */
+.zp-bar>nav[aria-label="Principal"]{display:flex;align-items:center;flex:1}
+.zp-bar>nav[aria-label="Principal"]>a:first-child{margin-left:auto}
+.zp-bar>nav[aria-label="Principal"]>a[href="request-a-call.html"]{
+ margin-left:auto;display:inline-flex;align-items:center;justify-content:center;
+ box-sizing:border-box;min-height:48px;padding:14px 23px;border:1px solid transparent;
+ background:#213651;color:#fff;font:500 14px/1.4 var(--sans);letter-spacing:.01em;
+ text-decoration:none;text-align:center;white-space:nowrap
+}
+.zp-bar>nav[aria-label="Principal"]>a[href="request-a-call.html"]:hover{background:#385370}
+@media(max-width:1110px){
+ .zp-bar>nav[aria-label="Principal"]>a:not([href="request-a-call.html"]){display:none}
+ .zp-bar>.zp-action{margin-left:0}
+}
+@media(max-width:720px){
+ .zp-bar>nav[aria-label="Principal"]>a[href="request-a-call.html"],.zp-bar>.zp-action{
+  font-size:13px;min-height:44px;padding:10px 12px
+ }
+}
+@media(max-width:520px){
+ .zp-bar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 8px;padding-bottom:12px}
+ .zp-bar>a:first-child{grid-area:1/1;justify-self:start}
+ .zp-bar>details{grid-area:1/2;justify-self:end}
+ .zp-bar>nav[aria-label="Principal"]{grid-area:2/1}
+ .zp-bar>.zp-action{grid-area:2/2}
+ .zp-bar>nav[aria-label="Principal"]>a[href="request-a-call.html"],.zp-bar>.zp-action{
+  width:100%;padding-inline:4px;box-sizing:border-box
+ }
+}
